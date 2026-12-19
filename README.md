@@ -83,3 +83,11 @@ Pasted and uploaded document text is processed in the browser and is not persist
 - AQ magenta: `#DF58CC`
 - Ink black: `#111318`
 - Canvas: `#F5F7F9`
+
+## Attribution and reuse
+
+**Research lead:** Aqueelah Emanuel, Founder of AQ’S CORNER LLC | [aqscorner.com](https://aqscorner.com).
+
+I directed the AI Governance Evidence (AGE) Methodology project, established the evidence-first review approach and shaped the workspace for assessing disclosed governance information. AI tools assisted with implementation support, refinement and documentation. The workspace assesses the supplied text; it cannot independently verify unpublished controls or determine compliance.
+
+© 2026 AQ’S CORNER LLC. All rights reserved in the original research, analysis and documentation except as expressly granted by any existing license. This notice does not change existing license terms or grant a new license. Third-party product names, screenshots, data, instructional materials and quoted material remain subject to their respective rights. Please credit Aqueelah Emanuel / AQ’S CORNER LLC and link to this repository when referencing the research.
