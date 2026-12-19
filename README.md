@@ -2,7 +2,7 @@
 
 AGE is a browser-based workspace for reviewing publicly available AI governance documentation using a consistent, evidence-first framework. It evaluates documentation completeness without assuming that an undisclosed practice or control does not exist.
 
-Created by **AQ’S Corner LLC** as part of the AI Governance Evidence (AGE) Methodology project.
+Created under the direction of **Aqueelah Emanuel, founder of [AQ’S CORNER LLC](https://aqscorner.com)**, as part of the AI Governance Evidence (AGE) Methodology project.
 
 ## Run the application
 
